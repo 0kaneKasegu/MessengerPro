@@ -13,6 +13,7 @@ import tn.amin.mpro2.hook.all.ThreadAttrsHook;
 import tn.amin.mpro2.hook.all.TypingIndicatorReceivedHook;
 import tn.amin.mpro2.hook.all.TypingIndicatorSentHook;
 import tn.amin.mpro2.hook.all.UIColorsHook;
+import tn.amin.mpro2.hook.all.UnsentNotificationRemoveHook;
 import tn.amin.mpro2.orca.OrcaGateway;
 
 public class MProHookManager extends HookManager {

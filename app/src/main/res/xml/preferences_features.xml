@@ -9,7 +9,7 @@
         android:key="mpro_ui_color_theme_enable"
         android:title="@string/pref_color_theme" />
     <SwitchPreference
-        android:defaultValue="true"
+        android:defaultValue="false"
         android:key="mpro_ui_color_theme_force"
         android:title="@string/pref_color_theme_force" />
 
@@ -24,6 +24,10 @@
         android:defaultValue="false"
         android:key="mpro_conversation_typing_indicator"
         android:title="@string/pref_disable_typing_indicator" />
+    <SwitchPreference
+        android:defaultValue="true"
+        android:key="mpro_unsentNotif"
+        android:title="@string/pref_disable_notification_removal" />
     <SwitchPreference
         android:defaultValue="true"
         android:key="mpro_conversation_lock"
